@@ -1,3 +1,5 @@
+![Fernwood Lab banner with a laptop, map, and misty forest](.github/fernwood-lab-banner.png)
+
 # Fernwood Lab - a hands-on bug bounty training lab
 
 Fernwood Travel is a **fictional company** with a deliberately vulnerable website,
